@@ -1,0 +1,84 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фермерский рынок — свежие продукты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">🌿 Фермерский рынок</a>
+        <div class="menu">
+            <a href="#home">Главная</a>
+            <a href="#products">Продукты</a>
+            <a href="#about">О нас</a>
+            <a href="#contact">Контакты</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div>
+            <p class="tag">НАТУРАЛЬНО И С ЛЮБОВЬЮ</p>
+            <h1>Свежие продукты<br>прямо с фермы</h1>
+            <p>Качественные фермерские продукты для вашей семьи.</p>
+            <a href="#products" class="btn">Смотреть продукты</a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Наши продукты</h2>
+        <div class="product-grid">
+            <article class="product">
+                <div class="product-icon">🍎</div>
+                <h3>Свежие яблоки</h3>
+                <p>Натуральные и сочные</p>
+                <strong>900 ₸ / кг</strong>
+            </article>
+            <article class="product">
+                <div class="product-icon">🥕</div>
+                <h3>Морковь</h3>
+                <p>Выращена на ферме</p>
+                <strong>450 ₸ / кг</strong>
+            </article>
+            <article class="product">
+                <div class="product-icon">🥛</div>
+                <h3>Домашнее молоко</h3>
+                <p>Натуральный продукт</p>
+                <strong>700 ₸ / л</strong>
+            </article>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>О нашем рынке</h2>
+        <p>Мы объединяем местных фермеров и покупателей.
+        Наша цель — сделать свежие и натуральные продукты доступными каждому.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Оставить заявку</h2>
+        <p>Заполните форму, и мы свяжемся с вами.</p>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Ваше имя" required>
+            <input type="email" id="email" placeholder="Ваш Email" required>
+            <textarea id="message" placeholder="Ваш заказ или сообщение" required></textarea>
+            <button type="submit">Отправить заявку</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Фермерский рынок. Все права защищены.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+```
